@@ -173,6 +173,11 @@ export default function GestureController({
           else if (lower.includes('right')) newMappings.right = label;
           else if (lower.includes('idle') || lower.includes('neutral') || lower.includes('stay')) newMappings.idle = label;
         });
+        // Custom label handling for Happy (jump) and Sad (duck)
+        const happyLabel = classes.find(l => l.toLowerCase().includes('happy'));
+        const sadLabel = classes.find(l => l.toLowerCase().includes('sad'));
+        if (happyLabel) newMappings.jump = happyLabel;
+        if (sadLabel) newMappings.duck = sadLabel;
         setMappings(newMappings);
       }
 
