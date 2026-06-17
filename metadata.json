@@ -1,0 +1,10 @@
+{
+  "name": "Gesture Platformer",
+  "description": "An 8-bit retro side-scroller platformer controlled via keyboard or real-time Teachable Machine gesture models.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
